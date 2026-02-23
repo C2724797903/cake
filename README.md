@@ -1,0 +1,1 @@
+主要代码为HTML+CSS+JavaScript，解压后直接通过浏览器运行即可
